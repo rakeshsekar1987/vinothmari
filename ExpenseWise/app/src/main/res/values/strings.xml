@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ExpenseWise</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Dashboard -->
+    <string name="total_spent">Total Spent</string>
+    <string name="budget_remaining">Budget Remaining</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    
+    <!-- Transactions -->
+    <string name="add_transaction">Add Transaction</string>
+    <string name="edit_transaction">Edit Transaction</string>
+    <string name="amount">Amount</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    
+    <!-- Categories -->
+    <string name="food">Food &amp; Dining</string>
+    <string name="transport">Transportation</string>
+    <string name="shopping">Shopping</string>
+    <string name="bills">Bills &amp; Utilities</string>
+    <string name="entertainment">Entertainment</string>
+    <string name="healthcare">Healthcare</string>
+    <string name="education">Education</string>
+    <string name="travel">Travel</string>
+    <string name="income">Income</string>
+    <string name="others">Others</string>
+    
+    <!-- Import -->
+    <string name="import_data">Import Data</string>
+    <string name="scan_sms">Scan SMS</string>
+    <string name="upload_statement">Upload Statement</string>
+    <string name="capture_receipt">Capture Receipt</string>
+    
+    <!-- Insights -->
+    <string name="spending_insights">Spending Insights</string>
+    <string name="spending_trend">Spending Trend</string>
+    <string name="top_categories">Top Categories</string>
+    <string name="top_merchants">Top Merchants</string>
+    
+    <!-- Permissions -->
+    <string name="sms_permission_title">SMS Permission Required</string>
+    <string name="sms_permission_message">ExpenseWise needs access to your SMS to automatically detect bank transactions. Your data stays on your device.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="skip">Skip</string>
+</resources>
